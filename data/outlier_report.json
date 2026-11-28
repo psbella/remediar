@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-27T19:38:01.437358-03:00",
+  "timestamp": "2026-11-28T18:39:29.820371-03:00",
   "total_registros": 13134,
-  "total_outliers": 121,
+  "total_outliers": 123,
   "outliers": [
     {
       "droga": "acetilsalicílico,ác., cafeína",
@@ -242,10 +242,10 @@
       "marca": "CIARAN",
       "presentacion": "5mg comp.x 60",
       "laboratorio": "Montpellier",
-      "precio": 136369.86,
+      "precio": 139097.27,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,272.83 << mediana_grupo $35,228.88"
+        "ppu $2,318.29 << mediana_grupo $35,933.46"
       ],
       "mediana_droga": 139645.43,
       "n_droga": 26
@@ -320,13 +320,26 @@
       "marca": "CORTEROID",
       "presentacion": "cr.x 30 g",
       "laboratorio": "Montpellier",
-      "precio": 13293.74,
+      "precio": 13586.2,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $443.12 << mediana_grupo $8,128.41"
+        "ppu $452.87 << mediana_grupo $8,307.22"
       ],
       "mediana_droga": 10182.67,
       "n_droga": 38
+    },
+    {
+      "droga": "betametasona, gentamicina",
+      "marca": "DEXALERGIN NF",
+      "presentacion": "cr.x 20 g",
+      "laboratorio": "Teva argentina",
+      "precio": 7919.71,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $7,919.71 < 25% mediana $32,378.05 (n=3)"
+      ],
+      "mediana_droga": 32378.05,
+      "n_droga": 3
     },
     {
       "droga": "bicalutamida",
@@ -533,7 +546,7 @@
       "razones": [
         "precio $49,474.86 < fence_low $64,465.09"
       ],
-      "mediana_droga": 74766.66,
+      "mediana_droga": 75019.23,
       "n_droga": 18
     },
     {
@@ -689,7 +702,7 @@
       "razones": [
         "ppu $128.09 << mediana_grupo $328,505.15"
       ],
-      "mediana_droga": 13625.7,
+      "mediana_droga": 13798.85,
       "n_droga": 22
     },
     {
@@ -697,12 +710,12 @@
       "marca": "NOVALGINA",
       "presentacion": "jbe.x 100 ml",
       "laboratorio": "Opella Healthca",
-      "precio": 16400.0,
+      "precio": 16760.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $164.00 << mediana_grupo $1,013.17"
+        "ppu $167.60 << mediana_grupo $1,035.46"
       ],
-      "mediana_droga": 13625.7,
+      "mediana_droga": 13798.85,
       "n_droga": 22
     },
     {
@@ -715,7 +728,7 @@
       "razones": [
         "ppu $99.91 << mediana_grupo $719.66"
       ],
-      "mediana_droga": 13625.7,
+      "mediana_droga": 13798.85,
       "n_droga": 22
     },
     {
@@ -723,12 +736,12 @@
       "marca": "NOVALGINA",
       "presentacion": "jbe.x 200 ml",
       "laboratorio": "Opella Healthca",
-      "precio": 24500.0,
+      "precio": 25039.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $122.50 << mediana_grupo $1,013.17"
+        "ppu $125.19 << mediana_grupo $1,035.46"
       ],
-      "mediana_droga": 13625.7,
+      "mediana_droga": 13798.85,
       "n_droga": 22
     },
     {
@@ -778,9 +791,9 @@
       "precio": 5536.86,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $5,536.86 < 25% mediana $23,632.12 (n=14)"
+        "precio $5,536.86 < 25% mediana $23,897.82 (n=14)"
       ],
-      "mediana_droga": 23632.12,
+      "mediana_droga": 23897.82,
       "n_droga": 14
     },
     {
@@ -827,12 +840,12 @@
       "marca": "BUSCAPINA",
       "presentacion": "grag.x 20",
       "laboratorio": "Opella Healthca",
-      "precio": 13550.0,
+      "precio": 13848.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $677.50 << mediana_grupo $3,972.08"
+        "ppu $692.40 << mediana_grupo $4,059.53"
       ],
-      "mediana_droga": 14550.0,
+      "mediana_droga": 14870.0,
       "n_droga": 5
     },
     {
@@ -974,9 +987,9 @@
       "precio": 1983.73,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $1,983.73 < 25% mediana $8,315.71 (n=38)"
+        "precio $1,983.73 < 25% mediana $8,398.05 (n=38)"
       ],
-      "mediana_droga": 8315.71,
+      "mediana_droga": 8398.05,
       "n_droga": 38
     },
     {
@@ -984,25 +997,38 @@
       "marca": "ALERPRIV",
       "presentacion": "jbe.x 60 ml",
       "laboratorio": "Montpellier",
-      "precio": 8233.83,
+      "precio": 8398.51,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $137.23 << mediana_grupo $858.58"
+        "ppu $139.98 << mediana_grupo $875.75"
       ],
-      "mediana_droga": 8315.71,
+      "mediana_droga": 8398.05,
       "n_droga": 38
+    },
+    {
+      "droga": "loratadina, betametasona",
+      "marca": "VIXIDONE LB",
+      "presentacion": "comp.x 10",
+      "laboratorio": "Siegfried",
+      "precio": 3026.87,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $3,026.87 < 25% mediana $12,130.40 (n=14)"
+      ],
+      "mediana_droga": 12130.4,
+      "n_droga": 14
     },
     {
       "droga": "loratadina, betametasona",
       "marca": "HISTAMINO CORTEROID L",
       "presentacion": "jbe.x 60 ml",
       "laboratorio": "Montpellier",
-      "precio": 11941.14,
+      "precio": 12120.26,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $199.02 << mediana_grupo $1,139.07"
+        "ppu $202.00 << mediana_grupo $1,156.16"
       ],
-      "mediana_droga": 12051.38,
+      "mediana_droga": 12130.4,
       "n_droga": 14
     },
     {
@@ -1013,9 +1039,9 @@
       "precio": 8268.5,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $8,268.50 < 25% mediana $34,222.94 (n=80)"
+        "precio $8,268.50 < 25% mediana $34,487.31 (n=80)"
       ],
-      "mediana_droga": 34222.94,
+      "mediana_droga": 34487.31,
       "n_droga": 80
     },
     {
@@ -1132,7 +1158,7 @@
       "razones": [
         "ppu $1,411.79 << mediana_grupo $8,605.55"
       ],
-      "mediana_droga": 44615.96,
+      "mediana_droga": 44994.02,
       "n_droga": 50
     },
     {
@@ -1221,7 +1247,7 @@
       "precio": 20351.82,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $20,351.82 < fence_low $21,367.75"
+        "precio $20,351.82 < fence_low $20,895.27"
       ],
       "mediana_droga": 60857.68,
       "n_droga": 32
@@ -1248,9 +1274,9 @@
       "precio": 11601.63,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $11,601.63 < 25% mediana $46,638.28 (n=112)"
+        "precio $11,601.63 < 25% mediana $46,709.35 (n=112)"
       ],
-      "mediana_droga": 46638.28,
+      "mediana_droga": 46709.35,
       "n_droga": 112
     },
     {
