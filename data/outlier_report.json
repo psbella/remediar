@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-29T18:39:41.322566-03:00",
+  "timestamp": "2026-12-01T01:36:54.076997-03:00",
   "total_registros": 13134,
-  "total_outliers": 123,
+  "total_outliers": 122,
   "outliers": [
     {
       "droga": "acetilsalicílico,ác., cafeína",
@@ -156,7 +156,7 @@
       "razones": [
         "ppu $13.73 << mediana_grupo $178.30"
       ],
-      "mediana_droga": 12200.0,
+      "mediana_droga": 12239.59,
       "n_droga": 115
     },
     {
@@ -169,7 +169,7 @@
       "razones": [
         "ppu $19.57 << mediana_grupo $125.96"
       ],
-      "mediana_droga": 12200.0,
+      "mediana_droga": 12239.59,
       "n_droga": 115
     },
     {
@@ -203,10 +203,10 @@
       "marca": "DARZITIL PLUS",
       "presentacion": "susp.x 90 ml",
       "laboratorio": "Fabra",
-      "precio": 19061.0,
+      "precio": 19480.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $211.79 << mediana_grupo $1,225.16"
+        "ppu $216.44 << mediana_grupo $1,252.12"
       ],
       "mediana_droga": 24975.0,
       "n_droga": 64
@@ -223,19 +223,6 @@
       ],
       "mediana_droga": 37095.57,
       "n_droga": 4
-    },
-    {
-      "droga": "apixaban",
-      "marca": "PIXATEMIS 5",
-      "presentacion": "5 mg comp.x 60",
-      "laboratorio": "Temis-Lostaló",
-      "precio": 114122.05,
-      "precio_outlier_tipo": "bajo_iqr",
-      "razones": [
-        "precio $114,122.05 < fence_low $115,414.91"
-      ],
-      "mediana_droga": 139645.43,
-      "n_droga": 26
     },
     {
       "droga": "apixaban",
@@ -325,7 +312,7 @@
       "razones": [
         "ppu $452.87 << mediana_grupo $8,307.22"
       ],
-      "mediana_droga": 10182.67,
+      "mediana_droga": 10297.25,
       "n_droga": 38
     },
     {
@@ -375,9 +362,9 @@
       "precio": 137156.02,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $137,156.02 < 25% mediana $579,469.94 (n=4)"
+        "precio $137,156.02 < 25% mediana $591,877.70 (n=4)"
       ],
-      "mediana_droga": 579469.94,
+      "mediana_droga": 591877.7,
       "n_droga": 4
     },
     {
@@ -437,12 +424,12 @@
       "marca": "CIPROFLOXACINA DENVER FAR",
       "presentacion": "500 mg comp.rec.x 10",
       "laboratorio": "Denver Farma",
-      "precio": 17760.78,
+      "precio": 18648.82,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $35.52 << mediana_grupo $1,289.69"
+        "ppu $37.30 << mediana_grupo $1,354.18"
       ],
-      "mediana_droga": 20018.81,
+      "mediana_droga": 20240.31,
       "n_droga": 46
     },
     {
@@ -515,12 +502,12 @@
       "marca": "NOLISIM",
       "presentacion": "100 mg/2ml IM/IV f.a.x1",
       "laboratorio": "Fada Pharma",
-      "precio": 63895.38,
+      "precio": 65812.24,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $638.95 << mediana_grupo $8,039.68"
+        "ppu $658.12 << mediana_grupo $8,280.87"
       ],
-      "mediana_droga": 63895.38,
+      "mediana_droga": 65812.24,
       "n_droga": 7
     },
     {
@@ -676,7 +663,7 @@
       "razones": [
         "ppu $129.75 << mediana_grupo $1,012.08"
       ],
-      "mediana_droga": 11120.71,
+      "mediana_droga": 11329.0,
       "n_droga": 17
     },
     {
@@ -758,19 +745,6 @@
       "n_droga": 3
     },
     {
-      "droga": "empagliflozina",
-      "marca": "BECIADIC",
-      "presentacion": "10mg comp.x 30",
-      "laboratorio": "Denver Farma",
-      "precio": 83615.4,
-      "precio_outlier_tipo": "bajo_iqr",
-      "razones": [
-        "precio $83,615.40 < fence_low $85,472.52"
-      ],
-      "mediana_droga": 106100.15,
-      "n_droga": 22
-    },
-    {
       "droga": "enalapril",
       "marca": "LOTRIAL",
       "presentacion": "2.5 mg comp.x 30",
@@ -823,6 +797,19 @@
       "n_droga": 2
     },
     {
+      "droga": "fingolimod",
+      "marca": "BIOMONAR",
+      "presentacion": "0.5 mg caps.x 28",
+      "laboratorio": "Biosidus S.A.U.",
+      "precio": 3194999.87,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $3,194,999.87 < 25% mediana $12,834,879.05 (n=11)"
+      ],
+      "mediana_droga": 12834879.05,
+      "n_droga": 11
+    },
+    {
       "droga": "hidrocortisona",
       "marca": "HIDROCORTISONA RICHET",
       "presentacion": "500 mg liof.f.a.x 1",
@@ -832,7 +819,7 @@
       "razones": [
         "ppu $122.34 << mediana_grupo $960.30"
       ],
-      "mediana_droga": 18561.36,
+      "mediana_droga": 18771.9,
       "n_droga": 22
     },
     {
@@ -906,10 +893,10 @@
       "marca": "EUGAMMA SN 10% INY",
       "presentacion": "5 g f.a.x 1 x 50 ml",
       "laboratorio": "Tuteur",
-      "precio": 5523140.87,
+      "precio": 5757542.97,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $1,104,628.17 << mediana_grupo $6,075,093.02"
+        "ppu $1,151,508.59 << mediana_grupo $6,332,919.97"
       ],
       "mediana_droga": 6327444.06,
       "n_droga": 30
@@ -924,7 +911,7 @@
       "razones": [
         "ppu $2,609.26 << mediana_grupo $47,342.49"
       ],
-      "mediana_droga": 206561.81,
+      "mediana_droga": 213206.1,
       "n_droga": 17
     },
     {
@@ -937,7 +924,7 @@
       "razones": [
         "ppu $161.37 << mediana_grupo $818.90"
       ],
-      "mediana_droga": 14613.71,
+      "mediana_droga": 14701.05,
       "n_droga": 49
     },
     {
@@ -1045,19 +1032,6 @@
       "n_droga": 80
     },
     {
-      "droga": "mebendazol",
-      "marca": "MEBUTAR 200",
-      "presentacion": "susp.x 30 ml",
-      "laboratorio": "Andrómaco",
-      "precio": 26407.27,
-      "precio_outlier_tipo": "inconsistencia_escala",
-      "razones": [
-        "ppu $880.24 << mediana_grupo $4,401.21"
-      ],
-      "mediana_droga": 26407.27,
-      "n_droga": 5
-    },
-    {
       "droga": "meropenem",
       "marca": "MEROPENEM RICHET",
       "presentacion": "500 mg IV iny.f.a.x 1",
@@ -1080,7 +1054,7 @@
       "razones": [
         "ppu $271.96 << mediana_grupo $117,154.37"
       ],
-      "mediana_droga": 282967.68,
+      "mediana_droga": 287252.93,
       "n_droga": 39
     },
     {
@@ -1088,12 +1062,12 @@
       "marca": "SALOFALK",
       "presentacion": "500 mg comp.x 100",
       "laboratorio": "LKM",
-      "precio": 389947.64,
+      "precio": 397746.59,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $779.90 << mediana_grupo $263,240.51"
+        "ppu $795.49 << mediana_grupo $268,505.32"
       ],
-      "mediana_droga": 282967.68,
+      "mediana_droga": 287252.93,
       "n_droga": 39
     },
     {
@@ -1101,12 +1075,12 @@
       "marca": "PENTASA",
       "presentacion": "500 mg comp.x 100",
       "laboratorio": "Ferring",
-      "precio": 424657.74,
+      "precio": 435274.19,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $849.32 << mediana_grupo $233,759.08"
+        "ppu $870.55 << mediana_grupo $239,603.05"
       ],
-      "mediana_droga": 282967.68,
+      "mediana_droga": 287252.93,
       "n_droga": 39
     },
     {
@@ -1114,12 +1088,12 @@
       "marca": "PENTASA",
       "presentacion": "500 mg comp.x 50",
       "laboratorio": "Ferring",
-      "precio": 222343.9,
+      "precio": 227902.5,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $444.69 << mediana_grupo $233,759.08"
+        "ppu $455.81 << mediana_grupo $239,603.05"
       ],
-      "mediana_droga": 282967.68,
+      "mediana_droga": 287252.93,
       "n_droga": 39
     },
     {
@@ -1127,12 +1101,12 @@
       "marca": "SALOFALK",
       "presentacion": "500 mg sup.x 30",
       "laboratorio": "LKM",
-      "precio": 203800.66,
+      "precio": 207876.67,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $407.60 << mediana_grupo $263,240.51"
+        "ppu $415.75 << mediana_grupo $268,505.32"
       ],
-      "mediana_droga": 282967.68,
+      "mediana_droga": 287252.93,
       "n_droga": 39
     },
     {
@@ -1143,9 +1117,9 @@
       "precio": 5086.78,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $5,086.78 < 25% mediana $21,156.05 (n=40)"
+        "precio $5,086.78 < 25% mediana $21,315.00 (n=40)"
       ],
-      "mediana_droga": 21156.05,
+      "mediana_droga": 21315.0,
       "n_droga": 40
     },
     {
@@ -1184,7 +1158,7 @@
       "razones": [
         "ppu $110.78 << mediana_grupo $665.77"
       ],
-      "mediana_droga": 23520.89,
+      "mediana_droga": 24086.56,
       "n_droga": 4
     },
     {
@@ -1208,7 +1182,7 @@
       "precio": 7303345.17,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,303,345.17 < fence_low $7,511,722.95"
+        "precio $7,303,345.17 < fence_low $7,459,347.63"
       ],
       "mediana_droga": 10100754.95,
       "n_droga": 32
@@ -1221,7 +1195,7 @@
       "precio": 7303345.17,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,303,345.17 < fence_low $7,511,722.95"
+        "precio $7,303,345.17 < fence_low $7,459,347.63"
       ],
       "mediana_droga": 10100754.95,
       "n_droga": 32
@@ -1302,7 +1276,7 @@
       "razones": [
         "ppu $1,294.63 << mediana_grupo $18,067.14"
       ],
-      "mediana_droga": 44688.44,
+      "mediana_droga": 45178.94,
       "n_droga": 58
     },
     {
@@ -1315,7 +1289,7 @@
       "razones": [
         "ppu $2,041.51 << mediana_grupo $31,905.66"
       ],
-      "mediana_droga": 44688.44,
+      "mediana_droga": 45178.94,
       "n_droga": 58
     },
     {
@@ -1328,7 +1302,7 @@
       "razones": [
         "ppu $2,286.84 << mediana_grupo $31,905.66"
       ],
-      "mediana_droga": 44688.44,
+      "mediana_droga": 45178.94,
       "n_droga": 58
     },
     {
@@ -1346,15 +1320,28 @@
     },
     {
       "droga": "sildenafil",
+      "marca": "BIFORT",
+      "presentacion": "25 mg comp.rec.x 2",
+      "laboratorio": "Finadiet",
+      "precio": 4831.23,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $4,831.23 < 25% mediana $19,523.54 (n=85)"
+      ],
+      "mediana_droga": 19523.54,
+      "n_droga": 85
+    },
+    {
+      "droga": "sildenafil",
       "marca": "VIAGRA",
       "presentacion": "50 mg comp.x 2",
       "laboratorio": "Aspen Pharma",
-      "precio": 18747.08,
+      "precio": 19523.54,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $374.94 << mediana_grupo $2,225.24"
+        "ppu $390.47 << mediana_grupo $2,317.40"
       ],
-      "mediana_droga": 19301.3,
+      "mediana_droga": 19523.54,
       "n_droga": 85
     },
     {
@@ -1365,9 +1352,9 @@
       "precio": 4668.09,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $4,668.09 < 25% mediana $19,301.30 (n=85)"
+        "precio $4,668.09 < 25% mediana $19,523.54 (n=85)"
       ],
-      "mediana_droga": 19301.3,
+      "mediana_droga": 19523.54,
       "n_droga": 85
     },
     {
@@ -1427,10 +1414,10 @@
       "marca": "ADRENOL",
       "presentacion": "jbe.x 100 ml",
       "laboratorio": "Fabra",
-      "precio": 16831.0,
+      "precio": 17201.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $168.31 << mediana_grupo $945.36"
+        "ppu $172.01 << mediana_grupo $966.15"
       ],
       "mediana_droga": 18555.38,
       "n_droga": 20
@@ -1599,9 +1586,9 @@
       "precio": 14417.76,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $14,417.76 < fence_low $15,618.52"
+        "precio $14,417.76 < fence_low $15,069.48"
       ],
-      "mediana_droga": 16617.91,
+      "mediana_droga": 16800.64,
       "n_droga": 6
     }
   ]
