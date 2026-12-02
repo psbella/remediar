@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-01T01:36:54.076997-03:00",
-  "total_registros": 13134,
-  "total_outliers": 122,
+  "timestamp": "2026-12-02T09:23:47.469136-03:00",
+  "total_registros": 13135,
+  "total_outliers": 123,
   "outliers": [
     {
       "droga": "acetilsalicílico,ác., cafeína",
@@ -11,9 +11,9 @@
       "precio": 1949.94,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $1,949.94 < 25% mediana $8,055.00 (n=8)"
+        "precio $1,949.94 < 25% mediana $8,216.50 (n=8)"
       ],
-      "mediana_droga": 8055.0,
+      "mediana_droga": 8216.5,
       "n_droga": 8
     },
     {
@@ -24,9 +24,9 @@
       "precio": 1949.94,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $1,949.94 < 25% mediana $8,055.00 (n=8)"
+        "precio $1,949.94 < 25% mediana $8,216.50 (n=8)"
       ],
-      "mediana_droga": 8055.0,
+      "mediana_droga": 8216.5,
       "n_droga": 8
     },
     {
@@ -37,9 +37,9 @@
       "precio": 1949.94,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $1,949.94 < 25% mediana $8,055.00 (n=8)"
+        "precio $1,949.94 < 25% mediana $8,216.50 (n=8)"
       ],
-      "mediana_droga": 8055.0,
+      "mediana_droga": 8216.5,
       "n_droga": 8
     },
     {
@@ -245,7 +245,7 @@
       "precio": 38634.83,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $257.57 << mediana_grupo $3,438.01"
+        "ppu $257.57 << mediana_grupo $3,474.28"
       ],
       "mediana_droga": 34754.0,
       "n_droga": 41
@@ -299,7 +299,7 @@
       "razones": [
         "precio $12,635.36 < fence_low $13,648.87"
       ],
-      "mediana_droga": 15003.57,
+      "mediana_droga": 15007.62,
       "n_droga": 6
     },
     {
@@ -336,7 +336,7 @@
       "precio": 105319.22,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $105,319.22 < fence_low $155,835.27"
+        "precio $105,319.22 < fence_low $226,319.71"
       ],
       "mediana_droga": 371437.24,
       "n_droga": 11
@@ -403,7 +403,7 @@
       "razones": [
         "ppu $248.00 << mediana_grupo $1,828.78"
       ],
-      "mediana_droga": 253550.92,
+      "mediana_droga": 270110.17,
       "n_droga": 8
     },
     {
@@ -437,12 +437,12 @@
       "marca": "CITARABINA KEMEX",
       "presentacion": "500 mg iny.f.a.x 1",
       "laboratorio": "Kemex",
-      "precio": 99489.61,
+      "precio": 101678.78,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $198.98 << mediana_grupo $84,980.29"
+        "ppu $203.36 << mediana_grupo $88,498.08"
       ],
-      "mediana_droga": 99489.61,
+      "mediana_droga": 101678.78,
       "n_droga": 5
     },
     {
@@ -450,10 +450,10 @@
       "marca": "CLONER",
       "presentacion": "gts.x 20 ml",
       "laboratorio": "Vannier",
-      "precio": 16045.43,
+      "precio": 16549.43,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $802.27 << mediana_grupo $4,851.25"
+        "ppu $827.47 << mediana_grupo $4,851.25"
       ],
       "mediana_droga": 16556.28,
       "n_droga": 116
@@ -663,7 +663,7 @@
       "razones": [
         "ppu $129.75 << mediana_grupo $1,012.08"
       ],
-      "mediana_droga": 11329.0,
+      "mediana_droga": 11376.36,
       "n_droga": 17
     },
     {
@@ -752,9 +752,9 @@
       "precio": 3615.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $3,615.00 < 25% mediana $14,742.76 (n=104)"
+        "precio $3,615.00 < 25% mediana $14,887.95 (n=104)"
       ],
-      "mediana_droga": 14742.76,
+      "mediana_droga": 14887.95,
       "n_droga": 104
     },
     {
@@ -780,7 +780,7 @@
       "razones": [
         "ppu $20.48 << mediana_grupo $259.08"
       ],
-      "mediana_droga": 51568.74,
+      "mediana_droga": 54494.72,
       "n_droga": 27
     },
     {
@@ -821,6 +821,19 @@
       ],
       "mediana_droga": 18771.9,
       "n_droga": 22
+    },
+    {
+      "droga": "hidroxiurea",
+      "marca": "HIDROXIUREA ECZANE",
+      "presentacion": "500 mg caps.x 20",
+      "laboratorio": "Eczane",
+      "precio": 136103.29,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $136,103.29 < 25% mediana $548,498.04 (n=5)"
+      ],
+      "mediana_droga": 548498.04,
+      "n_droga": 5
     },
     {
       "droga": "hioscina,n-butilbr.",
@@ -924,7 +937,7 @@
       "razones": [
         "ppu $161.37 << mediana_grupo $818.90"
       ],
-      "mediana_droga": 14701.05,
+      "mediana_droga": 14744.0,
       "n_droga": 49
     },
     {
@@ -1153,12 +1166,12 @@
       "marca": "NITROFURAZONA SERTEX",
       "presentacion": "pda.x 500 g",
       "laboratorio": "Sertex",
-      "precio": 55388.51,
+      "precio": 56551.67,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $110.78 << mediana_grupo $665.77"
+        "ppu $113.10 << mediana_grupo $679.75"
       ],
-      "mediana_droga": 24086.56,
+      "mediana_droga": 24342.92,
       "n_droga": 4
     },
     {
@@ -1182,9 +1195,9 @@
       "precio": 7303345.17,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,303,345.17 < fence_low $7,459,347.63"
+        "precio $7,303,345.17 < fence_low $7,861,836.14"
       ],
-      "mediana_droga": 10100754.95,
+      "mediana_droga": 10177850.89,
       "n_droga": 32
     },
     {
@@ -1195,9 +1208,9 @@
       "precio": 7303345.17,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,303,345.17 < fence_low $7,459,347.63"
+        "precio $7,303,345.17 < fence_low $7,861,836.14"
       ],
-      "mediana_droga": 10100754.95,
+      "mediana_droga": 10177850.89,
       "n_droga": 32
     },
     {
@@ -1218,12 +1231,12 @@
       "marca": "DATEVAN",
       "presentacion": "20 mg comp.x 10",
       "laboratorio": "Rontag",
-      "precio": 20351.82,
+      "precio": 20799.56,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $20,351.82 < fence_low $20,895.27"
+        "precio $20,799.56 < fence_low $20,895.27"
       ],
-      "mediana_droga": 60857.68,
+      "mediana_droga": 61523.57,
       "n_droga": 32
     },
     {
@@ -1276,7 +1289,7 @@
       "razones": [
         "ppu $1,294.63 << mediana_grupo $18,067.14"
       ],
-      "mediana_droga": 45178.94,
+      "mediana_droga": 45400.16,
       "n_droga": 58
     },
     {
@@ -1284,12 +1297,12 @@
       "marca": "RISPERDAL",
       "presentacion": "sol.oral x 100 ml",
       "laboratorio": "Janssen-Cilag",
-      "precio": 204151.15,
+      "precio": 207825.86,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,041.51 << mediana_grupo $31,905.66"
+        "ppu $2,078.26 << mediana_grupo $32,479.97"
       ],
-      "mediana_droga": 45178.94,
+      "mediana_droga": 45400.16,
       "n_droga": 58
     },
     {
@@ -1297,12 +1310,12 @@
       "marca": "RISPERDAL",
       "presentacion": "sol.oral x 30 ml",
       "laboratorio": "Janssen-Cilag",
-      "precio": 68605.27,
+      "precio": 69840.15,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,286.84 << mediana_grupo $31,905.66"
+        "ppu $2,328.00 << mediana_grupo $32,479.97"
       ],
-      "mediana_droga": 45178.94,
+      "mediana_droga": 45400.16,
       "n_droga": 58
     },
     {
@@ -1588,7 +1601,7 @@
       "razones": [
         "precio $14,417.76 < fence_low $15,069.48"
       ],
-      "mediana_droga": 16800.64,
+      "mediana_droga": 16806.82,
       "n_droga": 6
     }
   ]
