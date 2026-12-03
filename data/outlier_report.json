@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-02T09:23:47.469136-03:00",
+  "timestamp": "2026-12-03T02:03:37.504670-03:00",
   "total_registros": 13135,
-  "total_outliers": 123,
+  "total_outliers": 120,
   "outliers": [
     {
       "droga": "acetilsalicílico,ác., cafeína",
@@ -128,9 +128,9 @@
       "precio": 6687.34,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $6,687.34 < 25% mediana $27,236.89 (n=79)"
+        "precio $6,687.34 < 25% mediana $27,836.10 (n=79)"
       ],
-      "mediana_droga": 27236.89,
+      "mediana_droga": 27836.1,
       "n_droga": 79
     },
     {
@@ -141,9 +141,9 @@
       "precio": 6561.14,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $6,561.14 < 25% mediana $27,236.89 (n=79)"
+        "precio $6,561.14 < 25% mediana $27,836.10 (n=79)"
       ],
-      "mediana_droga": 27236.89,
+      "mediana_droga": 27836.1,
       "n_droga": 79
     },
     {
@@ -156,7 +156,7 @@
       "razones": [
         "ppu $13.73 << mediana_grupo $178.30"
       ],
-      "mediana_droga": 12239.59,
+      "mediana_droga": 12293.0,
       "n_droga": 115
     },
     {
@@ -169,7 +169,7 @@
       "razones": [
         "ppu $19.57 << mediana_grupo $125.96"
       ],
-      "mediana_droga": 12239.59,
+      "mediana_droga": 12293.0,
       "n_droga": 115
     },
     {
@@ -336,7 +336,7 @@
       "precio": 105319.22,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $105,319.22 < fence_low $226,319.71"
+        "precio $105,319.22 < fence_low $200,599.39"
       ],
       "mediana_droga": 371437.24,
       "n_droga": 11
@@ -429,7 +429,7 @@
       "razones": [
         "ppu $37.30 << mediana_grupo $1,354.18"
       ],
-      "mediana_droga": 20240.31,
+      "mediana_droga": 20597.96,
       "n_droga": 46
     },
     {
@@ -535,19 +535,6 @@
       ],
       "mediana_droga": 75019.23,
       "n_droga": 18
-    },
-    {
-      "droga": "darifenacina",
-      "marca": "CONTINEX",
-      "presentacion": "7.5mg comp.lib.prol.x 15",
-      "laboratorio": "Baliarda",
-      "precio": 29770.32,
-      "precio_outlier_tipo": "bajo_iqr",
-      "razones": [
-        "precio $29,770.32 < fence_low $30,882.05"
-      ],
-      "mediana_droga": 75268.41,
-      "n_droga": 10
     },
     {
       "droga": "desloratadina",
@@ -858,7 +845,7 @@
       "razones": [
         "ppu $11.55 << mediana_grupo $1,270.04"
       ],
-      "mediana_droga": 8640.0,
+      "mediana_droga": 8648.96,
       "n_droga": 149
     },
     {
@@ -866,12 +853,12 @@
       "marca": "IBUPROFENO VENT-3",
       "presentacion": "600 mg comp.x 20",
       "laboratorio": "Vent 3",
-      "precio": 7680.77,
+      "precio": 7834.39,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $12.80 << mediana_grupo $1,058.27"
+        "ppu $13.06 << mediana_grupo $1,079.43"
       ],
-      "mediana_droga": 8640.0,
+      "mediana_droga": 8648.96,
       "n_droga": 149
     },
     {
@@ -884,7 +871,7 @@
       "razones": [
         "ppu $21.07 << mediana_grupo $1,156.21"
       ],
-      "mediana_droga": 8640.0,
+      "mediana_droga": 8648.96,
       "n_droga": 149
     },
     {
@@ -896,9 +883,9 @@
       "precio_outlier_tipo": "bajo_absoluto",
       "razones": [
         "precio $1,348.73 < minimo $1,800",
-        "precio $1,348.73 < 25% mediana $8,640.00 (n=149)"
+        "precio $1,348.73 < 25% mediana $8,648.96 (n=149)"
       ],
-      "mediana_droga": 8640.0,
+      "mediana_droga": 8648.96,
       "n_droga": 149
     },
     {
@@ -1039,9 +1026,9 @@
       "precio": 8268.5,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $8,268.50 < 25% mediana $34,487.31 (n=80)"
+        "precio $8,268.50 < 25% mediana $34,716.09 (n=80)"
       ],
-      "mediana_droga": 34487.31,
+      "mediana_droga": 34716.09,
       "n_droga": 80
     },
     {
@@ -1062,10 +1049,10 @@
       "marca": "5-ASA 1000",
       "presentacion": "1000 mg sup.x 30",
       "laboratorio": "Domínguez",
-      "precio": 271961.48,
+      "precio": 280664.25,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $271.96 << mediana_grupo $117,154.37"
+        "ppu $280.66 << mediana_grupo $120,903.31"
       ],
       "mediana_droga": 287252.93,
       "n_droga": 39
@@ -1333,19 +1320,6 @@
     },
     {
       "droga": "sildenafil",
-      "marca": "BIFORT",
-      "presentacion": "25 mg comp.rec.x 2",
-      "laboratorio": "Finadiet",
-      "precio": 4831.23,
-      "precio_outlier_tipo": "bajo_relativo",
-      "razones": [
-        "precio $4,831.23 < 25% mediana $19,523.54 (n=85)"
-      ],
-      "mediana_droga": 19523.54,
-      "n_droga": 85
-    },
-    {
-      "droga": "sildenafil",
       "marca": "VIAGRA",
       "presentacion": "50 mg comp.x 2",
       "laboratorio": "Aspen Pharma",
@@ -1375,12 +1349,12 @@
       "marca": "RAPAMUNE",
       "presentacion": "sol.oral x 60 ml",
       "laboratorio": "Pfizer",
-      "precio": 2659658.15,
+      "precio": 2702212.68,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $44,327.64 << mediana_grupo $1,331,117.67"
+        "ppu $45,036.88 << mediana_grupo $1,352,415.55"
       ],
-      "mediana_droga": 2662235.33,
+      "mediana_droga": 2704831.1,
       "n_droga": 4
     },
     {
@@ -1489,19 +1463,6 @@
     },
     {
       "droga": "tadalafilo",
-      "marca": "TADAL 20",
-      "presentacion": "20 mg comp.rec.x 2",
-      "laboratorio": "Finadiet",
-      "precio": 22620.75,
-      "precio_outlier_tipo": "bajo_relativo",
-      "razones": [
-        "precio $22,620.75 < 25% mediana $91,782.27 (n=66)"
-      ],
-      "mediana_droga": 91782.27,
-      "n_droga": 66
-    },
-    {
-      "droga": "tadalafilo",
       "marca": "MOMENTUM",
       "presentacion": "20 mg comp.rec.x 4",
       "laboratorio": "Panalab",
@@ -1536,7 +1497,7 @@
       "razones": [
         "precio $4,932.82 < fence_low $4,938.76"
       ],
-      "mediana_droga": 18413.19,
+      "mediana_droga": 18431.71,
       "n_droga": 29
     },
     {
