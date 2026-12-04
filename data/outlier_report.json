@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-03T02:03:37.504670-03:00",
+  "timestamp": "2026-12-04T18:56:39.378541-03:00",
   "total_registros": 13135,
-  "total_outliers": 120,
+  "total_outliers": 119,
   "outliers": [
     {
       "droga": "acetilsalicílico,ác., cafeína",
@@ -234,7 +234,7 @@
       "razones": [
         "ppu $2,318.29 << mediana_grupo $35,933.46"
       ],
-      "mediana_droga": 139645.43,
+      "mediana_droga": 140880.55,
       "n_droga": 26
     },
     {
@@ -294,10 +294,10 @@
       "marca": "ORALSONE BENZOCAINA GEL",
       "presentacion": "gel x 10 g",
       "laboratorio": "Laboratorio Gra",
-      "precio": 12635.36,
+      "precio": 12951.25,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $12,635.36 < fence_low $13,648.87"
+        "precio $12,951.25 < fence_low $13,648.87"
       ],
       "mediana_droga": 15007.62,
       "n_droga": 6
@@ -1214,19 +1214,6 @@
       "n_droga": 80
     },
     {
-      "droga": "paroxetina",
-      "marca": "DATEVAN",
-      "presentacion": "20 mg comp.x 10",
-      "laboratorio": "Rontag",
-      "precio": 20799.56,
-      "precio_outlier_tipo": "bajo_iqr",
-      "razones": [
-        "precio $20,799.56 < fence_low $20,895.27"
-      ],
-      "mediana_droga": 61523.57,
-      "n_droga": 32
-    },
-    {
       "droga": "polisacaridosulfúrico,ác.(éste",
       "marca": "FLEBODERMA",
       "presentacion": "cr.x 30 g",
@@ -1235,9 +1222,9 @@
       "precio_outlier_tipo": "bajo_critico",
       "razones": [
         "precio $225.15 < minimo $1,800",
-        "precio $225.15 < 10% mediana $10,344.51"
+        "precio $225.15 < 10% mediana $10,569.61"
       ],
-      "mediana_droga": 10344.51,
+      "mediana_droga": 10569.61,
       "n_droga": 2
     },
     {
@@ -1248,9 +1235,9 @@
       "precio": 11601.63,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $11,601.63 < 25% mediana $46,709.35 (n=112)"
+        "precio $11,601.63 < 25% mediana $47,123.14 (n=112)"
       ],
-      "mediana_droga": 46709.35,
+      "mediana_droga": 47123.14,
       "n_droga": 112
     },
     {
@@ -1508,9 +1495,9 @@
       "precio": 26091.16,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $434.85 << mediana_grupo $2,589.18"
+        "ppu $434.85 << mediana_grupo $2,603.47"
       ],
-      "mediana_droga": 32693.15,
+      "mediana_droga": 32985.72,
       "n_droga": 4
     },
     {
