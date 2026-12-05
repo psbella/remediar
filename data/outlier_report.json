@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T18:56:39.378541-03:00",
+  "timestamp": "2026-12-05T18:50:52.067916-03:00",
   "total_registros": 13135,
   "total_outliers": 119,
   "outliers": [
@@ -1456,7 +1456,7 @@
       "precio": 43806.47,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,190.32 << mediana_grupo $12,882.36"
+        "ppu $2,190.32 << mediana_grupo $13,140.01"
       ],
       "mediana_droga": 91782.27,
       "n_droga": 66
