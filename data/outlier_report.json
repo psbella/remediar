@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T18:45:46.341771-03:00",
+  "timestamp": "2026-12-08T00:28:24.658389-03:00",
   "total_registros": 13135,
   "total_outliers": 119,
   "outliers": [
@@ -338,7 +338,7 @@
       "razones": [
         "precio $105,319.22 < fence_low $200,599.39"
       ],
-      "mediana_droga": 371437.24,
+      "mediana_droga": 390009.1,
       "n_droga": 11
     },
     {
