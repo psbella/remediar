@@ -1,8 +1,21 @@
 {
-  "timestamp": "2026-12-11T04:04:12.681960-03:00",
+  "timestamp": "2026-12-12T04:00:57.412776-03:00",
   "total_registros": 13135,
-  "total_outliers": 119,
+  "total_outliers": 120,
   "outliers": [
+    {
+      "droga": "abiraterona,acetato",
+      "marca": "ASTRODIL",
+      "presentacion": "comp.x 120",
+      "laboratorio": "Teva argentina",
+      "precio": 6712527.86,
+      "precio_outlier_tipo": "bajo_iqr",
+      "razones": [
+        "precio $6,712,527.86 < fence_low $6,876,979.30"
+      ],
+      "mediana_droga": 12910017.67,
+      "n_droga": 19
+    },
     {
       "droga": "acetilsalicílico,ác., cafeína",
       "marca": "ALIKAL",
@@ -1182,7 +1195,7 @@
       "precio": 7464018.77,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,464,018.77 < fence_low $7,868,953.97"
+        "precio $7,464,018.77 < fence_low $8,361,638.05"
       ],
       "mediana_droga": 10296961.91,
       "n_droga": 32
@@ -1195,7 +1208,7 @@
       "precio": 7464018.77,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,464,018.77 < fence_low $7,868,953.97"
+        "precio $7,464,018.77 < fence_low $8,361,638.05"
       ],
       "mediana_droga": 10296961.91,
       "n_droga": 32
@@ -1352,9 +1365,9 @@
       "precio": 12610.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $12,610.00 < 25% mediana $57,918.03 (n=17)"
+        "precio $12,610.00 < 25% mediana $63,258.51 (n=17)"
       ],
-      "mediana_droga": 57918.03,
+      "mediana_droga": 63258.51,
       "n_droga": 17
     },
     {
@@ -1365,9 +1378,9 @@
       "precio": 12810.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $12,810.00 < 25% mediana $57,918.03 (n=17)"
+        "precio $12,810.00 < 25% mediana $63,258.51 (n=17)"
       ],
-      "mediana_droga": 57918.03,
+      "mediana_droga": 63258.51,
       "n_droga": 17
     },
     {
