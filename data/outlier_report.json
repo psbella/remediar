@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-14T01:57:46.830871-03:00",
+  "timestamp": "2026-12-15T08:20:21.264201-03:00",
   "total_registros": 13135,
-  "total_outliers": 120,
+  "total_outliers": 121,
   "outliers": [
     {
       "droga": "abiraterona,acetato",
@@ -1186,6 +1186,19 @@
       ],
       "mediana_droga": 61304.24,
       "n_droga": 16
+    },
+    {
+      "droga": "paclitaxel",
+      "marca": "TAXOCRIS",
+      "presentacion": "100 mg a.x 1",
+      "laboratorio": "LKM Onco/Especi",
+      "precio": 476513.0,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $476,513.00 < 25% mediana $1,924,895.21 (n=41)"
+      ],
+      "mediana_droga": 1924895.21,
+      "n_droga": 41
     },
     {
       "droga": "palbociclib",
