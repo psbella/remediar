@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-15T08:20:21.264201-03:00",
+  "timestamp": "2026-12-16T03:56:55.309746-03:00",
   "total_registros": 13135,
-  "total_outliers": 121,
+  "total_outliers": 122,
   "outliers": [
     {
       "droga": "abiraterona,acetato",
@@ -858,7 +858,20 @@
       "razones": [
         "ppu $11.55 << mediana_grupo $1,270.04"
       ],
-      "mediana_droga": 8648.96,
+      "mediana_droga": 8770.0,
+      "n_droga": 149
+    },
+    {
+      "droga": "ibuprofeno",
+      "marca": "IBUPROFENO 600 FECOFAR",
+      "presentacion": "600 mg comp.x 20",
+      "laboratorio": "Fecofar",
+      "precio": 2174.59,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $2,174.59 < 25% mediana $8,770.00 (n=149)"
+      ],
+      "mediana_droga": 8770.0,
       "n_droga": 149
     },
     {
@@ -871,7 +884,7 @@
       "razones": [
         "ppu $13.06 << mediana_grupo $1,079.43"
       ],
-      "mediana_droga": 8648.96,
+      "mediana_droga": 8770.0,
       "n_droga": 149
     },
     {
@@ -884,7 +897,7 @@
       "razones": [
         "ppu $21.07 << mediana_grupo $1,156.21"
       ],
-      "mediana_droga": 8648.96,
+      "mediana_droga": 8770.0,
       "n_droga": 149
     },
     {
@@ -896,9 +909,9 @@
       "precio_outlier_tipo": "bajo_absoluto",
       "razones": [
         "precio $1,348.73 < minimo $1,800",
-        "precio $1,348.73 < 25% mediana $8,648.96 (n=149)"
+        "precio $1,348.73 < 25% mediana $8,770.00 (n=149)"
       ],
-      "mediana_droga": 8648.96,
+      "mediana_droga": 8770.0,
       "n_droga": 149
     },
     {
