@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T03:56:55.309746-03:00",
+  "timestamp": "2026-12-17T15:55:53.828233-03:00",
   "total_registros": 13135,
   "total_outliers": 122,
   "outliers": [
@@ -60,10 +60,10 @@
       "marca": "XICLOVIR",
       "presentacion": "200 mg comp.rec.x 30",
       "laboratorio": "Lazar",
-      "precio": 29740.39,
+      "precio": 30186.5,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $148.70 << mediana_grupo $890.83"
+        "ppu $150.93 << mediana_grupo $904.20"
       ],
       "mediana_droga": 23621.0,
       "n_droga": 35
@@ -73,10 +73,10 @@
       "marca": "XICLOVIR",
       "presentacion": "400 mg comp. x 20",
       "laboratorio": "Lazar",
-      "precio": 19702.56,
+      "precio": 19998.1,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $49.26 << mediana_grupo $890.83"
+        "ppu $50.00 << mediana_grupo $904.20"
       ],
       "mediana_droga": 23621.0,
       "n_droga": 35
@@ -86,10 +86,10 @@
       "marca": "XICLOVIR",
       "presentacion": "400 mg comp. x 40",
       "laboratorio": "Lazar",
-      "precio": 34948.49,
+      "precio": 35472.72,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $87.37 << mediana_grupo $890.83"
+        "ppu $88.68 << mediana_grupo $904.20"
       ],
       "mediana_droga": 23621.0,
       "n_droga": 35
@@ -164,10 +164,10 @@
       "marca": "AMOXI DUO MAR",
       "presentacion": "875 mg comp. x 14",
       "laboratorio": "Mar",
-      "precio": 12010.0,
+      "precio": 12200.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $13.73 << mediana_grupo $178.30"
+        "ppu $13.94 << mediana_grupo $181.00"
       ],
       "mediana_droga": 12293.0,
       "n_droga": 115
@@ -208,7 +208,7 @@
       "razones": [
         "ppu $52.10 << mediana_grupo $17,187.46"
       ],
-      "mediana_droga": 24975.0,
+      "mediana_droga": 25350.0,
       "n_droga": 64
     },
     {
@@ -221,7 +221,7 @@
       "razones": [
         "ppu $216.44 << mediana_grupo $1,252.12"
       ],
-      "mediana_droga": 24975.0,
+      "mediana_droga": 25350.0,
       "n_droga": 64
     },
     {
@@ -570,7 +570,7 @@
       "precio": 11009.12,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $220.18 << mediana_grupo $1,462.00"
+        "ppu $220.18 << mediana_grupo $1,482.28"
       ],
       "mediana_droga": 13090.77,
       "n_droga": 24
@@ -606,10 +606,10 @@
       "marca": "DESLORAMAR",
       "presentacion": "susp.fco.x 60 ml",
       "laboratorio": "Mar",
-      "precio": 11380.0,
+      "precio": 11550.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $189.67 << mediana_grupo $1,360.00"
+        "ppu $192.50 << mediana_grupo $1,380.00"
       ],
       "mediana_droga": 13090.77,
       "n_droga": 24
@@ -619,12 +619,12 @@
       "marca": "DESLORAMAR CORT",
       "presentacion": "susp.fco.x 60 ml",
       "laboratorio": "Mar",
-      "precio": 12630.0,
+      "precio": 12820.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $210.50 << mediana_grupo $1,278.25"
+        "ppu $213.67 << mediana_grupo $1,297.43"
       ],
-      "mediana_droga": 13285.84,
+      "mediana_droga": 13380.84,
       "n_droga": 12
     },
     {
@@ -723,10 +723,10 @@
       "marca": "NOVEMINA",
       "presentacion": "jbe.x 120 ml",
       "laboratorio": "Lazar",
-      "precio": 11989.57,
+      "precio": 12169.41,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $99.91 << mediana_grupo $719.66"
+        "ppu $101.41 << mediana_grupo $730.45"
       ],
       "mediana_droga": 13798.85,
       "n_droga": 22
@@ -853,10 +853,10 @@
       "marca": "IBUMULTIN",
       "presentacion": "600 mg comp. x 10",
       "laboratorio": "Lazar",
-      "precio": 6932.41,
+      "precio": 7036.4,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $11.55 << mediana_grupo $1,270.04"
+        "ppu $11.73 << mediana_grupo $1,289.09"
       ],
       "mediana_droga": 8770.0,
       "n_droga": 149
@@ -958,12 +958,12 @@
       "marca": "LACTULON",
       "presentacion": "jbe.x 120 ml",
       "laboratorio": "Lazar",
-      "precio": 18475.46,
+      "precio": 18752.59,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $153.96 << mediana_grupo $1,653.82"
+        "ppu $156.27 << mediana_grupo $1,678.62"
       ],
-      "mediana_droga": 20429.75,
+      "mediana_droga": 20736.2,
       "n_droga": 9
     },
     {
@@ -971,12 +971,12 @@
       "marca": "LACTULON",
       "presentacion": "jbe.x 250 ml",
       "laboratorio": "Lazar",
-      "precio": 30948.91,
+      "precio": 31413.14,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $123.80 << mediana_grupo $1,653.82"
+        "ppu $125.65 << mediana_grupo $1,678.62"
       ],
-      "mediana_droga": 20429.75,
+      "mediana_droga": 20736.2,
       "n_droga": 9
     },
     {
@@ -1143,9 +1143,9 @@
       "precio": 5086.78,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $5,086.78 < 25% mediana $21,315.00 (n=40)"
+        "precio $5,086.78 < 25% mediana $21,462.07 (n=40)"
       ],
-      "mediana_droga": 21315.0,
+      "mediana_droga": 21462.07,
       "n_droga": 40
     },
     {
@@ -1249,7 +1249,7 @@
       "razones": [
         "ppu $405.57 << mediana_grupo $26,554.79"
       ],
-      "mediana_droga": 10533.99,
+      "mediana_droga": 10613.57,
       "n_droga": 80
     },
     {
@@ -1388,10 +1388,10 @@
       "marca": "HYPERSOL",
       "presentacion": "3% spray nasal x 45 ml",
       "laboratorio": "Cassará",
-      "precio": 12610.0,
+      "precio": 12800.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $12,610.00 < 25% mediana $63,258.51 (n=17)"
+        "precio $12,800.00 < 25% mediana $63,258.51 (n=17)"
       ],
       "mediana_droga": 63258.51,
       "n_droga": 17
@@ -1401,10 +1401,10 @@
       "marca": "HYPERSOL GOTAS",
       "presentacion": "sol.hipertonica x 7.5ml",
       "laboratorio": "Cassará",
-      "precio": 12810.0,
+      "precio": 13000.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $12,810.00 < 25% mediana $63,258.51 (n=17)"
+        "precio $13,000.00 < 25% mediana $63,258.51 (n=17)"
       ],
       "mediana_droga": 63258.51,
       "n_droga": 17
