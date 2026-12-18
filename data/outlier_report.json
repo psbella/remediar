@@ -1,8 +1,21 @@
 {
-  "timestamp": "2026-12-17T15:55:53.828233-03:00",
+  "timestamp": "2026-12-18T15:45:20.143544-03:00",
   "total_registros": 13135,
-  "total_outliers": 122,
+  "total_outliers": 124,
   "outliers": [
+    {
+      "droga": "abiraterona,acetato",
+      "marca": "ZYVALIX PLUS",
+      "presentacion": "500 mg comp.x 60",
+      "laboratorio": "LKM Onco/Especi",
+      "precio": 7115094.0,
+      "precio_outlier_tipo": "bajo_iqr",
+      "razones": [
+        "precio $7,115,094.00 < fence_low $7,297,867.41"
+      ],
+      "mediana_droga": 12910017.67,
+      "n_droga": 19
+    },
     {
       "droga": "abiraterona,acetato",
       "marca": "ASTRODIL",
@@ -11,7 +24,7 @@
       "precio": 6712527.86,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $6,712,527.86 < fence_low $6,876,979.30"
+        "precio $6,712,527.86 < fence_low $7,297,867.41"
       ],
       "mediana_droga": 12910017.67,
       "n_droga": 19
@@ -411,12 +424,12 @@
       "marca": "CEFUROXIMA RICHET",
       "presentacion": "500 mg comp.x 8",
       "laboratorio": "Richet",
-      "precio": 142388.17,
+      "precio": 163746.4,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $284.78 << mediana_grupo $21,645.70"
+        "ppu $327.49 << mediana_grupo $21,989.61"
       ],
-      "mediana_droga": 142388.17,
+      "mediana_droga": 163746.4,
       "n_droga": 3
     },
     {
@@ -557,7 +570,7 @@
       "precio": 49474.86,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $49,474.86 < fence_low $64,465.09"
+        "precio $49,474.86 < fence_low $63,275.76"
       ],
       "mediana_droga": 75019.23,
       "n_droga": 18
@@ -572,7 +585,7 @@
       "razones": [
         "ppu $220.18 << mediana_grupo $1,482.28"
       ],
-      "mediana_droga": 13090.77,
+      "mediana_droga": 13186.8,
       "n_droga": 24
     },
     {
@@ -585,7 +598,7 @@
       "razones": [
         "ppu $222.97 << mediana_grupo $2,153.70"
       ],
-      "mediana_droga": 13090.77,
+      "mediana_droga": 13186.8,
       "n_droga": 24
     },
     {
@@ -598,7 +611,7 @@
       "razones": [
         "ppu $230.28 << mediana_grupo $1,617.01"
       ],
-      "mediana_droga": 13090.77,
+      "mediana_droga": 13186.8,
       "n_droga": 24
     },
     {
@@ -611,7 +624,7 @@
       "razones": [
         "ppu $192.50 << mediana_grupo $1,380.00"
       ],
-      "mediana_droga": 13090.77,
+      "mediana_droga": 13186.8,
       "n_droga": 24
     },
     {
@@ -801,12 +814,12 @@
       "marca": "ESMOLOL RICHET",
       "presentacion": "2500 mg a.x 10 ml x 1",
       "laboratorio": "Richet",
-      "precio": 972796.75,
+      "precio": 987388.7,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $389.12 << mediana_grupo $2,436.78"
+        "ppu $394.96 << mediana_grupo $2,473.33"
       ],
-      "mediana_droga": 710619.98,
+      "mediana_droga": 721279.27,
       "n_droga": 2
     },
     {
@@ -827,12 +840,12 @@
       "marca": "HIDROCORTISONA RICHET",
       "presentacion": "500 mg liof.f.a.x 1",
       "laboratorio": "Richet",
-      "precio": 61168.32,
+      "precio": 62085.84,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $122.34 << mediana_grupo $960.30"
+        "ppu $124.17 << mediana_grupo $974.70"
       ],
-      "mediana_droga": 18771.9,
+      "mediana_droga": 18906.77,
       "n_droga": 22
     },
     {
@@ -924,7 +937,7 @@
       "razones": [
         "ppu $1,151,508.59 << mediana_grupo $6,332,919.97"
       ],
-      "mediana_droga": 6327444.06,
+      "mediana_droga": 6374102.76,
       "n_droga": 30
     },
     {
@@ -1062,12 +1075,12 @@
       "marca": "MEROPENEM RICHET",
       "presentacion": "500 mg IV iny.f.a.x 1",
       "laboratorio": "Richet",
-      "precio": 127745.22,
+      "precio": 129661.4,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $255.49 << mediana_grupo $118,264.15"
+        "ppu $259.32 << mediana_grupo $120,038.11"
       ],
-      "mediana_droga": 127745.22,
+      "mediana_droga": 129661.4,
       "n_droga": 7
     },
     {
@@ -1221,7 +1234,7 @@
       "precio": 7464018.77,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,464,018.77 < fence_low $8,361,638.05"
+        "precio $7,464,018.77 < fence_low $8,548,038.04"
       ],
       "mediana_droga": 10296961.91,
       "n_droga": 32
@@ -1234,7 +1247,7 @@
       "precio": 7464018.77,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $7,464,018.77 < fence_low $8,361,638.05"
+        "precio $7,464,018.77 < fence_low $8,548,038.04"
       ],
       "mediana_droga": 10296961.91,
       "n_droga": 32
@@ -1251,6 +1264,19 @@
       ],
       "mediana_droga": 10613.57,
       "n_droga": 80
+    },
+    {
+      "droga": "paroxetina",
+      "marca": "DATEVAN",
+      "presentacion": "20 mg comp.x 10",
+      "laboratorio": "Rontag",
+      "precio": 20799.56,
+      "precio_outlier_tipo": "bajo_iqr",
+      "razones": [
+        "precio $20,799.56 < fence_low $21,425.04"
+      ],
+      "mediana_droga": 62105.72,
+      "n_droga": 32
     },
     {
       "droga": "polisacaridosulfúrico,ác.(éste",
@@ -1284,12 +1310,12 @@
       "marca": "RIFAMPICINA RICHET",
       "presentacion": "300 mg caps.x 8",
       "laboratorio": "Richet",
-      "precio": 25561.49,
+      "precio": 25944.91,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $85.20 << mediana_grupo $711.55"
+        "ppu $86.48 << mediana_grupo $722.22"
       ],
-      "mediana_droga": 25561.49,
+      "mediana_droga": 25944.91,
       "n_droga": 5
     },
     {
@@ -1302,7 +1328,7 @@
       "razones": [
         "ppu $1,294.63 << mediana_grupo $18,067.14"
       ],
-      "mediana_droga": 45400.16,
+      "mediana_droga": 45514.71,
       "n_droga": 58
     },
     {
@@ -1315,7 +1341,7 @@
       "razones": [
         "ppu $2,078.26 << mediana_grupo $32,479.97"
       ],
-      "mediana_droga": 45400.16,
+      "mediana_droga": 45514.71,
       "n_droga": 58
     },
     {
@@ -1328,7 +1354,7 @@
       "razones": [
         "ppu $2,328.00 << mediana_grupo $32,479.97"
       ],
-      "mediana_droga": 45400.16,
+      "mediana_droga": 45514.71,
       "n_droga": 58
     },
     {
@@ -1521,7 +1547,7 @@
       "precio": 4932.82,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $4,932.82 < fence_low $4,938.76"
+        "precio $4,932.82 < fence_low $5,076.33"
       ],
       "mediana_droga": 18431.71,
       "n_droga": 29
@@ -1544,12 +1570,12 @@
       "marca": "VANCOMICINA RICHET",
       "presentacion": "500 mg iny.IV f.a.x 1",
       "laboratorio": "Richet",
-      "precio": 29464.67,
+      "precio": 29906.64,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $58.93 << mediana_grupo $25,188.31"
+        "ppu $59.81 << mediana_grupo $25,566.13"
       ],
-      "mediana_droga": 29464.67,
+      "mediana_droga": 29906.64,
       "n_droga": 7
     },
     {
