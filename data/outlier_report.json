@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T15:45:20.143544-03:00",
+  "timestamp": "2026-12-19T15:14:34.162789-03:00",
   "total_registros": 13135,
   "total_outliers": 124,
   "outliers": [
@@ -125,12 +125,12 @@
       "marca": "VERMIZOLE",
       "presentacion": "200 mg comp.x 6",
       "laboratorio": "Lafedar",
-      "precio": 24222.14,
+      "precio": 24585.47,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $121.11 << mediana_grupo $3,443.07"
+        "ppu $122.93 << mediana_grupo $3,494.72"
       ],
-      "mediana_droga": 24026.87,
+      "mediana_droga": 24387.27,
       "n_droga": 9
     },
     {
@@ -138,12 +138,12 @@
       "marca": "VERMIZOLE",
       "presentacion": "400 mg comp.x 6",
       "laboratorio": "Lafedar",
-      "precio": 37209.88,
+      "precio": 37768.03,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $93.02 << mediana_grupo $3,443.07"
+        "ppu $94.42 << mediana_grupo $3,494.72"
       ],
-      "mediana_droga": 24026.87,
+      "mediana_droga": 24387.27,
       "n_droga": 9
     },
     {
@@ -468,7 +468,7 @@
       "razones": [
         "ppu $37.30 << mediana_grupo $1,354.18"
       ],
-      "mediana_droga": 20597.96,
+      "mediana_droga": 20752.45,
       "n_droga": 46
     },
     {
@@ -676,7 +676,7 @@
       "razones": [
         "ppu $1,548.29 << mediana_grupo $9,740.53"
       ],
-      "mediana_droga": 35346.49,
+      "mediana_droga": 35614.24,
       "n_droga": 40
     },
     {
@@ -1065,9 +1065,9 @@
       "precio": 8268.5,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $8,268.50 < 25% mediana $34,716.09 (n=80)"
+        "precio $8,268.50 < 25% mediana $34,975.70 (n=80)"
       ],
-      "mediana_droga": 34716.09,
+      "mediana_droga": 34975.7,
       "n_droga": 80
     },
     {
@@ -1171,7 +1171,7 @@
       "razones": [
         "ppu $1,411.79 << mediana_grupo $8,605.55"
       ],
-      "mediana_droga": 44994.02,
+      "mediana_droga": 44835.0,
       "n_droga": 50
     },
     {
@@ -1458,7 +1458,7 @@
       "razones": [
         "ppu $172.01 << mediana_grupo $966.15"
       ],
-      "mediana_droga": 18555.38,
+      "mediana_droga": 18692.12,
       "n_droga": 20
     },
     {
@@ -1466,12 +1466,12 @@
       "marca": "SPECTREX",
       "presentacion": "susp.oral x 100 ml",
       "laboratorio": "Lafedar",
-      "precio": 17790.33,
+      "precio": 18057.19,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $177.90 << mediana_grupo $1,502.81"
+        "ppu $180.57 << mediana_grupo $1,525.35"
       ],
-      "mediana_droga": 18555.38,
+      "mediana_droga": 18692.12,
       "n_droga": 20
     },
     {
@@ -1484,7 +1484,7 @@
       "razones": [
         "ppu $105.24 << mediana_grupo $682.29"
       ],
-      "mediana_droga": 18555.38,
+      "mediana_droga": 18692.12,
       "n_droga": 20
     },
     {
@@ -1549,7 +1549,7 @@
       "razones": [
         "precio $4,932.82 < fence_low $5,076.33"
       ],
-      "mediana_droga": 18431.71,
+      "mediana_droga": 18505.0,
       "n_droga": 29
     },
     {
