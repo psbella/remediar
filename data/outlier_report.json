@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-22T17:20:09.281042-03:00",
+  "timestamp": "2026-12-23T16:53:21.809554-03:00",
   "total_registros": 13135,
-  "total_outliers": 125,
+  "total_outliers": 126,
   "outliers": [
     {
       "droga": "abiraterona,acetato",
@@ -589,6 +589,19 @@
       "n_droga": 18
     },
     {
+      "droga": "darifenacina",
+      "marca": "CONTINEX",
+      "presentacion": "7.5mg comp.lib.prol.x 15",
+      "laboratorio": "Baliarda",
+      "precio": 29770.32,
+      "precio_outlier_tipo": "bajo_iqr",
+      "razones": [
+        "precio $29,770.32 < fence_low $30,464.84"
+      ],
+      "mediana_droga": 75268.41,
+      "n_droga": 10
+    },
+    {
       "droga": "desloratadina",
       "marca": "DELORAT",
       "presentacion": "5mg/10ml jbe.x 50 ml",
@@ -814,12 +827,12 @@
       "marca": "HEMAX",
       "presentacion": "2000 UI f.a. x 1 x 1 ml",
       "laboratorio": "Biosidus S.A.U.",
-      "precio": 40969.69,
+      "precio": 42608.48,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $20.48 << mediana_grupo $259.08"
+        "ppu $21.30 << mediana_grupo $269.44"
       ],
-      "mediana_droga": 54494.72,
+      "mediana_droga": 56674.51,
       "n_droga": 27
     },
     {
@@ -1169,9 +1182,9 @@
       "precio": 5086.78,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $5,086.78 < 25% mediana $21,462.07 (n=40)"
+        "precio $5,086.78 < 25% mediana $21,475.00 (n=40)"
       ],
-      "mediana_droga": 21462.07,
+      "mediana_droga": 21475.0,
       "n_droga": 40
     },
     {
@@ -1393,7 +1406,7 @@
       "razones": [
         "ppu $390.47 << mediana_grupo $2,317.40"
       ],
-      "mediana_droga": 19523.54,
+      "mediana_droga": 19590.82,
       "n_droga": 85
     },
     {
@@ -1404,9 +1417,9 @@
       "precio": 4668.09,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $4,668.09 < 25% mediana $19,523.54 (n=85)"
+        "precio $4,668.09 < 25% mediana $19,590.82 (n=85)"
       ],
-      "mediana_droga": 19523.54,
+      "mediana_droga": 19590.82,
       "n_droga": 85
     },
     {
@@ -1534,7 +1547,7 @@
       "precio": 43806.47,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,190.32 << mediana_grupo $13,140.01"
+        "ppu $2,190.32 << mediana_grupo $13,271.41"
       ],
       "mediana_droga": 91782.27,
       "n_droga": 66
@@ -1560,9 +1573,9 @@
       "precio": 4932.82,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $4,932.82 < fence_low $5,343.40"
+        "precio $4,932.82 < fence_low $5,236.31"
       ],
-      "mediana_droga": 18505.0,
+      "mediana_droga": 18708.18,
       "n_droga": 29
     },
     {
