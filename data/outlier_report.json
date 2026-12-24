@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T16:53:21.809554-03:00",
+  "timestamp": "2026-12-24T16:54:11.267263-03:00",
   "total_registros": 13135,
   "total_outliers": 126,
   "outliers": [
@@ -154,9 +154,9 @@
       "precio": 6687.34,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $6,687.34 < 25% mediana $27,836.10 (n=79)"
+        "precio $6,687.34 < 25% mediana $28,700.00 (n=79)"
       ],
-      "mediana_droga": 27836.1,
+      "mediana_droga": 28700.0,
       "n_droga": 79
     },
     {
@@ -167,9 +167,9 @@
       "precio": 6561.14,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $6,561.14 < 25% mediana $27,836.10 (n=79)"
+        "precio $6,561.14 < 25% mediana $28,700.00 (n=79)"
       ],
-      "mediana_droga": 27836.1,
+      "mediana_droga": 28700.0,
       "n_droga": 79
     },
     {
@@ -307,10 +307,10 @@
       "marca": "TREXBIOTIC",
       "presentacion": "500 mg comp.rec.x 6",
       "laboratorio": "Casasco",
-      "precio": 26176.61,
+      "precio": 26569.27,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $52.35 << mediana_grupo $965.00"
+        "ppu $53.14 << mediana_grupo $979.47"
       ],
       "mediana_droga": 20782.6,
       "n_droga": 68
@@ -320,12 +320,12 @@
       "marca": "ERNEX",
       "presentacion": "liq.x 120 ml",
       "laboratorio": "Casasco",
-      "precio": 18431.23,
+      "precio": 18707.71,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $153.59 << mediana_grupo $1,011.35"
+        "ppu $155.90 << mediana_grupo $1,026.52"
       ],
-      "mediana_droga": 18431.23,
+      "mediana_droga": 18707.71,
       "n_droga": 5
     },
     {
@@ -481,7 +481,7 @@
       "razones": [
         "ppu $37.30 << mediana_grupo $1,354.18"
       ],
-      "mediana_droga": 20752.45,
+      "mediana_droga": 20877.2,
       "n_droga": 46
     },
     {
@@ -507,7 +507,7 @@
       "razones": [
         "ppu $827.47 << mediana_grupo $4,851.25"
       ],
-      "mediana_droga": 16621.69,
+      "mediana_droga": 16741.51,
       "n_droga": 116
     },
     {
@@ -515,12 +515,12 @@
       "marca": "QUAZEMIC",
       "presentacion": "gts.x 20 ml",
       "laboratorio": "Casasco",
-      "precio": 16551.95,
+      "precio": 16800.23,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $827.60 << mediana_grupo $11,869.55"
+        "ppu $840.01 << mediana_grupo $12,047.59"
       ],
-      "mediana_droga": 16621.69,
+      "mediana_droga": 16741.51,
       "n_droga": 116
     },
     {
@@ -533,7 +533,7 @@
       "razones": [
         "ppu $843.05 << mediana_grupo $11,712.60"
       ],
-      "mediana_droga": 16621.69,
+      "mediana_droga": 16741.51,
       "n_droga": 116
     },
     {
@@ -580,26 +580,13 @@
       "marca": "DAPAX",
       "presentacion": "5 mg comp.rec.x 30",
       "laboratorio": "Baliarda",
-      "precio": 49474.86,
+      "precio": 49870.66,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $49,474.86 < fence_low $63,275.76"
+        "precio $49,870.66 < fence_low $64,742.94"
       ],
       "mediana_droga": 75336.24,
       "n_droga": 18
-    },
-    {
-      "droga": "darifenacina",
-      "marca": "CONTINEX",
-      "presentacion": "7.5mg comp.lib.prol.x 15",
-      "laboratorio": "Baliarda",
-      "precio": 29770.32,
-      "precio_outlier_tipo": "bajo_iqr",
-      "razones": [
-        "precio $29,770.32 < fence_low $30,464.84"
-      ],
-      "mediana_droga": 75268.41,
-      "n_droga": 10
     },
     {
       "droga": "desloratadina",
@@ -702,7 +689,7 @@
       "razones": [
         "ppu $1,548.29 << mediana_grupo $9,740.53"
       ],
-      "mediana_droga": 35614.24,
+      "mediana_droga": 35876.68,
       "n_droga": 40
     },
     {
@@ -723,12 +710,12 @@
       "marca": "LIXERAL",
       "presentacion": "120 mg cáps.x 14",
       "laboratorio": "Casasco",
-      "precio": 1856063.29,
+      "precio": 1882048.17,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $1,856,063.29 < 25% mediana $7,427,216.53 (n=11)"
+        "precio $1,882,048.17 < 25% mediana $7,531,197.57 (n=11)"
       ],
-      "mediana_droga": 7427216.53,
+      "mediana_droga": 7531197.57,
       "n_droga": 11
     },
     {
@@ -741,7 +728,7 @@
       "razones": [
         "ppu $128.09 << mediana_grupo $328,505.15"
       ],
-      "mediana_droga": 13798.85,
+      "mediana_droga": 13898.85,
       "n_droga": 22
     },
     {
@@ -754,7 +741,7 @@
       "razones": [
         "ppu $167.60 << mediana_grupo $1,035.46"
       ],
-      "mediana_droga": 13798.85,
+      "mediana_droga": 13898.85,
       "n_droga": 22
     },
     {
@@ -767,7 +754,7 @@
       "razones": [
         "ppu $101.41 << mediana_grupo $730.45"
       ],
-      "mediana_droga": 13798.85,
+      "mediana_droga": 13898.85,
       "n_droga": 22
     },
     {
@@ -780,7 +767,7 @@
       "razones": [
         "ppu $125.19 << mediana_grupo $1,035.46"
       ],
-      "mediana_droga": 13798.85,
+      "mediana_droga": 13898.85,
       "n_droga": 22
     },
     {
@@ -860,6 +847,19 @@
       ],
       "mediana_droga": 12834879.05,
       "n_droga": 11
+    },
+    {
+      "droga": "furosemida",
+      "marca": "KOLKIN",
+      "presentacion": "40 mg comp.x 50",
+      "laboratorio": "Duncan",
+      "precio": 6141.86,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $6,141.86 < 25% mediana $24,568.57 (n=13)"
+      ],
+      "mediana_droga": 24568.57,
+      "n_droga": 13
     },
     {
       "droga": "hidrocortisona",
@@ -1067,7 +1067,7 @@
       "razones": [
         "ppu $202.00 << mediana_grupo $1,156.16"
       ],
-      "mediana_droga": 12130.4,
+      "mediana_droga": 12232.15,
       "n_droga": 14
     },
     {
@@ -1119,7 +1119,7 @@
       "razones": [
         "ppu $280.66 << mediana_grupo $120,903.31"
       ],
-      "mediana_droga": 287252.93,
+      "mediana_droga": 290041.87,
       "n_droga": 39
     },
     {
@@ -1132,7 +1132,7 @@
       "razones": [
         "ppu $795.49 << mediana_grupo $268,505.32"
       ],
-      "mediana_droga": 287252.93,
+      "mediana_droga": 290041.87,
       "n_droga": 39
     },
     {
@@ -1145,7 +1145,7 @@
       "razones": [
         "ppu $870.55 << mediana_grupo $239,603.05"
       ],
-      "mediana_droga": 287252.93,
+      "mediana_droga": 290041.87,
       "n_droga": 39
     },
     {
@@ -1158,7 +1158,7 @@
       "razones": [
         "ppu $455.81 << mediana_grupo $239,603.05"
       ],
-      "mediana_droga": 287252.93,
+      "mediana_droga": 290041.87,
       "n_droga": 39
     },
     {
@@ -1171,7 +1171,7 @@
       "razones": [
         "ppu $415.75 << mediana_grupo $268,505.32"
       ],
-      "mediana_droga": 287252.93,
+      "mediana_droga": 290041.87,
       "n_droga": 39
     },
     {
@@ -1192,10 +1192,10 @@
       "marca": "MONTRATE",
       "presentacion": "sob.x 30",
       "laboratorio": "Casasco",
-      "precio": 42353.74,
+      "precio": 42989.04,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $1,411.79 << mediana_grupo $8,605.55"
+        "ppu $1,432.97 << mediana_grupo $8,734.63"
       ],
       "mediana_droga": 44895.29,
       "n_droga": 50
@@ -1236,7 +1236,7 @@
       "razones": [
         "ppu $284.08 << mediana_grupo $1,479.10"
       ],
-      "mediana_droga": 61304.24,
+      "mediana_droga": 61633.21,
       "n_droga": 16
     },
     {
@@ -1299,7 +1299,7 @@
       "precio": 20799.56,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $20,799.56 < fence_low $21,425.04"
+        "precio $20,799.56 < fence_low $21,532.53"
       ],
       "mediana_droga": 62105.72,
       "n_droga": 32
@@ -1326,9 +1326,9 @@
       "precio": 11601.63,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $11,601.63 < 25% mediana $47,129.14 (n=112)"
+        "precio $11,601.63 < 25% mediana $47,306.28 (n=112)"
       ],
-      "mediana_droga": 47129.14,
+      "mediana_droga": 47306.28,
       "n_droga": 112
     },
     {
@@ -1549,7 +1549,7 @@
       "razones": [
         "ppu $2,190.32 << mediana_grupo $13,271.41"
       ],
-      "mediana_droga": 91782.27,
+      "mediana_droga": 92468.9,
       "n_droga": 66
     },
     {
@@ -1573,7 +1573,7 @@
       "precio": 4932.82,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $4,932.82 < fence_low $5,236.31"
+        "precio $4,932.82 < fence_low $5,102.10"
       ],
       "mediana_droga": 18708.18,
       "n_droga": 29
@@ -1638,7 +1638,7 @@
       "precio": 14417.76,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $14,417.76 < fence_low $15,069.48"
+        "precio $14,417.76 < fence_low $15,694.48"
       ],
       "mediana_droga": 16806.82,
       "n_droga": 6
