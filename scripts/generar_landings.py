@@ -246,7 +246,7 @@ RELACIONADAS = {
     "diazepam": ["clonazepam", "alprazolam", "lorazepam"],
     "sertralina": ["escitalopram", "fluoxetina", "venlafaxina"],
     "escitalopram": ["sertralina", "fluoxetina", "venlafaxina"],
-    "fluoxetina": ["sertralina", ["escitalopram"], "venlafaxina"],
+    "fluoxetina": ["sertralina", "escitalopram", "venlafaxina"],
     "venlafaxina": ["sertralina", "escitalopram", "bupropion"],
     "bupropion": ["venlafaxina", "sertralina"],
     "risperidona": ["quetiapina", "olanzapina", "haloperidol"],
@@ -819,6 +819,7 @@ for droga_slug in DROGAS:
                 <p class="footer-h">Sitio</p>
                 <a href="/"><svg width="20" height="20" aria-hidden="true"><use href="#ic-tb-search"/></svg>Buscar</a>
                 <a href="about.html"><svg width="20" height="20" aria-hidden="true"><use href="#ic-tb-info-circle"/></svg>Cómo funciona</a>
+                <a href="medicamentos.html"><svg width="20" height="20" aria-hidden="true"><use href="#ic-tb-file-text"/></svg>Medicamentos</a>
             </nav>
             <nav class="footer-col" aria-label="Legal">
                 <p class="footer-h">Legal</p>
@@ -859,6 +860,62 @@ for droga_slug in DROGAS:
 print(f"\n✅ {len(DROGAS)} landings generadas.")
 
 
+# ── GENERAR ÍNDICE DE MEDICAMENTOS ─────────────────────────────────────
+# Enlace HTML estatico a todas las landings: la home no las enlaza.
+def generar_indice():
+    grupos: dict[str, list] = {}
+    for slug in sorted(DROGAS):
+        grupos.setdefault(slug[0].upper(), []).append(slug)
+
+    secciones = ''
+    for letra, slugs in grupos.items():
+        items = ''.join(
+            f'''<a href="{s}.html" class="relacionado-card">
+            <div class="relacionado-nombre">{esc(s.replace('-', ' ').title())}</div>
+        </a>''' for s in slugs)
+        secciones += f'''<section class="relacionados">
+    <h2>{letra}</h2>
+    <div class="relacionados-grid">{items}</div>
+</section>'''
+
+    pagina = f'''<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precios de medicamentos por droga | remedi.ar</title>
+    <meta name="description" content="Listado de {len(DROGAS)} drogas con sus precios en Argentina. Datos SIAFAR/COFA.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://remedi.ar/medicamentos.html">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="manifest" href="manifest.json">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9YFWN54197"></script>
+</head>
+<body>
+<div class="container">
+    <main>
+        <nav class="breadcrumb">
+            <a href="index.html">Inicio</a>
+            <span class="breadcrumb-sep">›</span>
+            <span class="breadcrumb-actual">Medicamentos</span>
+        </nav>
+        <div class="landing-hero">
+            <h1>Precios de medicamentos por droga</h1>
+        </div>
+        {secciones}
+    </main>
+</div>
+<script src="js/landing.js" defer></script>
+</body>
+</html>'''
+
+    (BASE_DIR / "medicamentos.html").write_text(pagina, encoding='utf-8')
+    print(f"✅ medicamentos.html generado con {len(DROGAS)} enlaces")
+
+generar_indice()
+
+
 # ── GENERAR SITEMAP ────────────────────────────────────────────────────
 def generar_sitemap():
     urls = []
@@ -875,10 +932,9 @@ def generar_sitemap():
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>""")
-    for slug, freq, pri in [("about", "monthly", "0.5"), ("privacidad", "monthly", "0.3"), ("terminos", "monthly", "0.3")]:
+    for slug, freq, pri in [("medicamentos", "weekly", "0.8"), ("about", "monthly", "0.5"), ("privacidad", "monthly", "0.3"), ("terminos", "monthly", "0.3")]:
         urls.append(f"""  <url>
     <loc>https://remedi.ar/{slug}.html</loc>
-    <lastmod>{LASTMOD}</lastmod>
     <changefreq>{freq}</changefreq>
     <priority>{pri}</priority>
   </url>""")
