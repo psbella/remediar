@@ -901,7 +901,8 @@ def generar_indice():
             <span class="breadcrumb-actual">Medicamentos</span>
         </nav>
         <div class="landing-hero">
-            <h1>Precios de medicamentos por droga</h1>
+            <h1>Los {len(DROGAS)} medicamentos más buscados</h1>
+            <p class="landing-subtitulo">Para ver el listado completo, <a href="index.html">usá el buscador</a>.</p>
         </div>
         {secciones}
     </main>

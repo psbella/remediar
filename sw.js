@@ -1,5 +1,5 @@
 // sw.js — Service Worker remedi.ar
-const CACHE_NAME   = 'remediar-v41';
+const CACHE_NAME   = 'remediar-v42';
 const CACHE_STATIC = [
     '/',
     '/index.html',

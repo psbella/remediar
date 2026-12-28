@@ -1397,6 +1397,7 @@ body {
 .landing-hero { text-align: left; margin-bottom: 16px; }
 .landing-hero h1 { font-size: 1.6rem; font-weight: 600; color: var(--text-1); margin-bottom: 6px; }
 .landing-subtitulo { font-size: 14px; color: var(--teal-dark); font-weight: 500; margin-bottom: 4px; }
+.landing-subtitulo a { color: inherit; }
 .landing-rango-precio { font-size: 13px; color: var(--text-3); }
 
 .landing-descripcion {
