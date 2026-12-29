@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T20:45:34.706446-03:00",
+  "timestamp": "2026-12-29T18:08:47.477523-03:00",
   "total_registros": 13135,
   "total_outliers": 126,
   "outliers": [
@@ -13,7 +13,7 @@
       "razones": [
         "precio $7,115,094.00 < fence_low $7,297,867.41"
       ],
-      "mediana_droga": 12910017.67,
+      "mediana_droga": 12979688.85,
       "n_droga": 19
     },
     {
@@ -26,7 +26,7 @@
       "razones": [
         "precio $6,712,527.86 < fence_low $7,297,867.41"
       ],
-      "mediana_droga": 12910017.67,
+      "mediana_droga": 12979688.85,
       "n_droga": 19
     },
     {
@@ -336,9 +336,9 @@
       "precio": 12951.25,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $12,951.25 < fence_low $13,648.87"
+        "precio $12,951.25 < fence_low $13,800.13"
       ],
-      "mediana_droga": 15007.62,
+      "mediana_droga": 15489.1,
       "n_droga": 6
     },
     {
@@ -390,7 +390,7 @@
       "razones": [
         "precio $2,562,209.02 < fence_low $2,618,985.89"
       ],
-      "mediana_droga": 8341842.57,
+      "mediana_droga": 8399550.19,
       "n_droga": 6
     },
     {
@@ -609,7 +609,7 @@
       "precio": 13378.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $222.97 << mediana_grupo $2,153.70"
+        "ppu $222.97 << mediana_grupo $2,161.50"
       ],
       "mediana_droga": 13186.8,
       "n_droga": 24
@@ -788,10 +788,10 @@
       "marca": "LOTRIAL",
       "presentacion": "2.5 mg comp.x 30",
       "laboratorio": "Roemmers",
-      "precio": 3615.0,
+      "precio": 3651.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $3,615.00 < 25% mediana $14,887.95 (n=104)"
+        "precio $3,651.00 < 25% mediana $14,887.95 (n=104)"
       ],
       "mediana_droga": 14887.95,
       "n_droga": 104
@@ -1362,10 +1362,10 @@
       "marca": "RISPERDAL",
       "presentacion": "sol.oral x 100 ml",
       "laboratorio": "Janssen-Cilag",
-      "precio": 207825.86,
+      "precio": 210943.25,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,078.26 << mediana_grupo $32,479.97"
+        "ppu $2,109.43 << mediana_grupo $32,967.17"
       ],
       "mediana_droga": 45514.71,
       "n_droga": 58
@@ -1375,10 +1375,10 @@
       "marca": "RISPERDAL",
       "presentacion": "sol.oral x 30 ml",
       "laboratorio": "Janssen-Cilag",
-      "precio": 69840.15,
+      "precio": 70887.75,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $2,328.00 << mediana_grupo $32,479.97"
+        "ppu $2,362.93 << mediana_grupo $32,967.17"
       ],
       "mediana_droga": 45514.71,
       "n_droga": 58
@@ -1638,9 +1638,9 @@
       "precio": 14417.76,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $14,417.76 < fence_low $15,694.48"
+        "precio $14,417.76 < fence_low $15,184.38"
       ],
-      "mediana_droga": 16806.82,
+      "mediana_droga": 16976.58,
       "n_droga": 6
     }
   ]
