@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-29T18:08:47.477523-03:00",
+  "timestamp": "2026-12-30T17:39:48.765362-03:00",
   "total_registros": 13135,
-  "total_outliers": 126,
+  "total_outliers": 127,
   "outliers": [
     {
       "droga": "abiraterona,acetato",
@@ -182,7 +182,7 @@
       "razones": [
         "ppu $13.94 << mediana_grupo $181.00"
       ],
-      "mediana_droga": 12459.9,
+      "mediana_droga": 12477.0,
       "n_droga": 115
     },
     {
@@ -195,7 +195,7 @@
       "razones": [
         "ppu $20.35 << mediana_grupo $126.35"
       ],
-      "mediana_droga": 12459.9,
+      "mediana_droga": 12477.0,
       "n_droga": 115
     },
     {
@@ -229,10 +229,10 @@
       "marca": "DARZITIL PLUS",
       "presentacion": "susp.x 90 ml",
       "laboratorio": "Fabra",
-      "precio": 19480.0,
+      "precio": 20064.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $216.44 << mediana_grupo $1,252.12"
+        "ppu $222.93 << mediana_grupo $1,270.91"
       ],
       "mediana_droga": 25350.0,
       "n_droga": 64
@@ -312,7 +312,7 @@
       "razones": [
         "ppu $53.14 << mediana_grupo $979.47"
       ],
-      "mediana_droga": 20782.6,
+      "mediana_droga": 20937.61,
       "n_droga": 68
     },
     {
@@ -481,7 +481,7 @@
       "razones": [
         "ppu $37.30 << mediana_grupo $1,354.18"
       ],
-      "mediana_droga": 20877.2,
+      "mediana_droga": 20906.95,
       "n_droga": 46
     },
     {
@@ -736,10 +736,10 @@
       "marca": "NOVALGINA",
       "presentacion": "jbe.x 100 ml",
       "laboratorio": "Opella Healthca",
-      "precio": 16760.0,
+      "precio": 17345.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $167.60 << mediana_grupo $1,035.46"
+        "ppu $173.45 << mediana_grupo $1,056.16"
       ],
       "mediana_droga": 13898.85,
       "n_droga": 22
@@ -762,10 +762,10 @@
       "marca": "NOVALGINA",
       "presentacion": "jbe.x 200 ml",
       "laboratorio": "Opella Healthca",
-      "precio": 25039.0,
+      "precio": 25915.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $125.19 << mediana_grupo $1,035.46"
+        "ppu $129.57 << mediana_grupo $1,056.16"
       ],
       "mediana_droga": 13898.85,
       "n_droga": 22
@@ -791,9 +791,9 @@
       "precio": 3651.0,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $3,651.00 < 25% mediana $14,887.95 (n=104)"
+        "precio $3,651.00 < 25% mediana $15,028.65 (n=104)"
       ],
-      "mediana_droga": 14887.95,
+      "mediana_droga": 15028.65,
       "n_droga": 104
     },
     {
@@ -879,12 +879,12 @@
       "marca": "BUSCAPINA",
       "presentacion": "grag.x 20",
       "laboratorio": "Opella Healthca",
-      "precio": 13848.0,
+      "precio": 14194.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $692.40 << mediana_grupo $4,059.53"
+        "ppu $709.70 << mediana_grupo $4,161.02"
       ],
-      "mediana_droga": 14870.0,
+      "mediana_droga": 15242.0,
       "n_droga": 5
     },
     {
@@ -976,7 +976,7 @@
       "razones": [
         "ppu $2,609.26 << mediana_grupo $48,194.65"
       ],
-      "mediana_droga": 213206.1,
+      "mediana_droga": 216889.9,
       "n_droga": 17
     },
     {
@@ -989,7 +989,7 @@
       "razones": [
         "ppu $161.37 << mediana_grupo $831.20"
       ],
-      "mediana_droga": 14862.14,
+      "mediana_droga": 14965.0,
       "n_droga": 49
     },
     {
@@ -1078,9 +1078,9 @@
       "precio": 8268.5,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $8,268.50 < 25% mediana $34,975.70 (n=80)"
+        "precio $8,268.50 < 25% mediana $35,458.94 (n=80)"
       ],
-      "mediana_droga": 34975.7,
+      "mediana_droga": 35458.94,
       "n_droga": 80
     },
     {
@@ -1106,7 +1106,7 @@
       "razones": [
         "ppu $259.32 << mediana_grupo $120,038.11"
       ],
-      "mediana_droga": 129661.4,
+      "mediana_droga": 163519.0,
       "n_droga": 7
     },
     {
@@ -1182,9 +1182,9 @@
       "precio": 5086.78,
       "precio_outlier_tipo": "bajo_relativo",
       "razones": [
-        "precio $5,086.78 < 25% mediana $21,475.00 (n=40)"
+        "precio $5,086.78 < 25% mediana $21,634.00 (n=40)"
       ],
-      "mediana_droga": 21475.0,
+      "mediana_droga": 21634.0,
       "n_droga": 40
     },
     {
@@ -1197,7 +1197,7 @@
       "razones": [
         "ppu $1,432.97 << mediana_grupo $8,734.63"
       ],
-      "mediana_droga": 44895.29,
+      "mediana_droga": 45092.39,
       "n_droga": 50
     },
     {
@@ -1299,7 +1299,7 @@
       "precio": 20799.56,
       "precio_outlier_tipo": "bajo_iqr",
       "razones": [
-        "precio $20,799.56 < fence_low $21,532.53"
+        "precio $20,799.56 < fence_low $21,053.26"
       ],
       "mediana_droga": 62105.72,
       "n_droga": 32
@@ -1354,7 +1354,7 @@
       "razones": [
         "ppu $1,312.11 << mediana_grupo $18,311.05"
       ],
-      "mediana_droga": 45514.71,
+      "mediana_droga": 45830.32,
       "n_droga": 58
     },
     {
@@ -1367,7 +1367,7 @@
       "razones": [
         "ppu $2,109.43 << mediana_grupo $32,967.17"
       ],
-      "mediana_droga": 45514.71,
+      "mediana_droga": 45830.32,
       "n_droga": 58
     },
     {
@@ -1380,7 +1380,7 @@
       "razones": [
         "ppu $2,362.93 << mediana_grupo $32,967.17"
       ],
-      "mediana_droga": 45514.71,
+      "mediana_droga": 45830.32,
       "n_droga": 58
     },
     {
@@ -1479,10 +1479,10 @@
       "marca": "ADRENOL",
       "presentacion": "jbe.x 100 ml",
       "laboratorio": "Fabra",
-      "precio": 17201.0,
+      "precio": 17459.0,
       "precio_outlier_tipo": "inconsistencia_escala",
       "razones": [
-        "ppu $172.01 << mediana_grupo $966.15"
+        "ppu $174.59 << mediana_grupo $980.64"
       ],
       "mediana_droga": 19164.06,
       "n_droga": 20
@@ -1541,6 +1541,19 @@
     },
     {
       "droga": "tadalafilo",
+      "marca": "TADAL 20",
+      "presentacion": "20 mg comp.rec.x 2",
+      "laboratorio": "Finadiet",
+      "precio": 23118.41,
+      "precio_outlier_tipo": "bajo_relativo",
+      "razones": [
+        "precio $23,118.41 < 25% mediana $93,159.00 (n=66)"
+      ],
+      "mediana_droga": 93159.0,
+      "n_droga": 66
+    },
+    {
+      "droga": "tadalafilo",
       "marca": "MOMENTUM",
       "presentacion": "20 mg comp.rec.x 4",
       "laboratorio": "Panalab",
@@ -1549,7 +1562,7 @@
       "razones": [
         "ppu $2,190.32 << mediana_grupo $13,271.41"
       ],
-      "mediana_droga": 92468.9,
+      "mediana_droga": 93159.0,
       "n_droga": 66
     },
     {
